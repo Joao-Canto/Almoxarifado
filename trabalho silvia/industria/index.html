@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Almoxarifado - Sistema de Manutenção</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Sistema de Almoxarifado</h1>
+<p>Operador: <b>João Pedro</b></p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Entrada / Saída de Peças</h2>
+
+<input type="text" id="peca" placeholder="Nome da peça">
+
+<select id="tipo">
+<option value="entrada">Entrada</option>
+<option value="saida">Saída</option>
+</select>
+
+<input type="number" id="quantidade" placeholder="Quantidade">
+
+<input type="number" id="estoqueMin" placeholder="Estoque mínimo">
+
+<button onclick="registrarMovimento()">Registrar</button>
+</div>
+
+
+<div class="card">
+<h2>Registrar peça utilizada na OS</h2>
+
+<input type="text" id="os" placeholder="Número da OS">
+<input type="text" id="pecaOS" placeholder="Peça utilizada">
+<input type="number" id="qtdOS" placeholder="Quantidade">
+
+<button onclick="registrarOS()">Registrar uso</button>
+</div>
+
+
+<div class="card">
+<h2>Vincular peça ao equipamento</h2>
+
+<input type="text" id="pecaEquip" placeholder="Peça">
+<input type="text" id="equipamento" placeholder="Equipamento">
+
+<button onclick="vincular()">Vincular</button>
+</div>
+
+
+<div class="card">
+<h2>Estoque</h2>
+
+<table id="tabelaEstoque">
+<tr>
+<th>Peça</th>
+<th>Quantidade</th>
+<th>Estoque mínimo</th>
+<th>Status</th>
+</tr>
+</table>
+
+</div>
+
+
+<div class="card">
+<h2>Inventário</h2>
+<button onclick="gerarInventario()">Gerar inventário</button>
+
+<ul id="inventario"></ul>
+</div>
+
+
+<div class="card">
+<h2>Consumo por equipamento</h2>
+<ul id="consumoEquip"></ul>
+</div>
+
+
+<div class="card">
+<h2>Solicitar reposição de material</h2>
+
+<input type="text" id="reposicao" placeholder="Nome da peça">
+
+<button onclick="solicitarReposicao()">Solicitar</button>
+
+<ul id="listaReposicao"></ul>
+</div>
+
+</div>
+
+<footer>
+Sistema acadêmico de manutenção industrial
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
